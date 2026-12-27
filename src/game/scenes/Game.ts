@@ -61,7 +61,7 @@ export class Game extends Scene {
                 `assets/sprites/${sheet}.png`, 
                 { frameWidth: BUTTON_SPRITES.frameWidth, frameHeight: BUTTON_SPRITES.frameHeight}))
 
-        this.load.spritesheet('fruit', 'assets/sprites/fruit+.png', { frameWidth: 16, frameHeight: 16 });
+        this.load.spritesheet('fruit', 'assets/sprites/fruit_plus.png', { frameWidth: 16, frameHeight: 16 });
         
     }
 
